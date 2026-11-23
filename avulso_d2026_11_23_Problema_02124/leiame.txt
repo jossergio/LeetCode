@@ -1,0 +1,29 @@
+Direto no LeetCode.
+
+Era o problema do dia anterior, 22, que eu havia visto mas tive preguiça de
+implementar.
+
+A plataforma me apresentava duas soluções, que eu nem olhei. Após postar, posso
+afirmar que minha ideia não é igual a nenhuma.
+
+Fiz em Rust, para praticar.
+
+Em seguida, resolvi fazer um segundo modelo, para ficar mais rusticiano do que o
+primeiro modelo, que já era, mas para ficar mais. Só não ficou com linha única
+porque tive que converter uma string para vetor, antes de processar.
+
+Modelo 1 (Rust): 0ms. Melhor, impossível. Memória, mediana. Executava dois
+laços (iteradores) antes de fazer um teste final. Ou seja: perdia um pouco de
+tempo e um pouco de memória e ficou um pouco grande.
+
+Modelo 2 (Rust): 0ms. Melhor, impossível. Memória, medianamente boa. Utilizava
+um match aninhado, realizando o segundo só se fosse necessário.
+
+Vendo as postagens dos demais, vi modelos com uma ideia interessante: um laço
+simples, onde, na pior das hipóteses, seria O(n), pois, através de um teste com
+o valor anterior, se houvesse qualquer inversão, já seria falso e encerraria.
+
+A primeira ideia da plataforma era bem interessante, O(n) de passagem única,
+mas acumulando o primeiro e o último de uma forma um pouco primitiva.
+
+A segunda só buscava o padrão invertido direto na string.
