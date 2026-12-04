@@ -1,0 +1,17 @@
+Direto no LeetCode e pelo tablet.
+
+A plataforma me apresentava uma solução, que eu nem olhei.
+
+Após postar, vi que, com ajustes, minha ideia era semelhante à da plataforma.
+
+Antes de registrar, como tive uma outra ideia, vendo as postagens dos demais,
+fiz um segundo modelo.
+
+Modelo 1 (JavaScript): 1ms. Mediano. Memória, ruim. Era um laço simples, até o
+meio, mas utilizando variáveis ajustadas.
+
+Modelo 2 (JavaScript): 2ms. Muito ruim. Memória, medianamente ruim. Utilizava
+dois ponteiros, que vinham em sentidos opostos.
+
+Em 0ms, cópia parecida com o modelo da plataforma. Mas ía até o final e o da
+plataforma até a metade. Só essa diferença.
