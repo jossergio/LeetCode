@@ -1,0 +1,27 @@
+Direto no LeetCode e pelo tablet.
+
+A plataforma me apresentava um modelo, que eu nem olhei.
+
+Tive uma ideia e, vendo a dica da plataforma, vi que estaria em um caminho
+certo.
+
+A ideia geral da plataforma era semelhante à minha ideia. Mas com bons ajustes
+de implementação.
+
+Minha implementação utilizava uma função auxiliar e a da plataforma era um pouco
+mais direta.
+
+Em JavaScript, para praticar.
+
+157ms. Mediano.
+
+Memória, medianamente ruim.
+
+Apesar de simples, foi um pouquinho trabalhoso. Especialmente por estar no
+tablet.
+
+Vi cópias modificadas (alterava nomes de variáveis e acrescentava comentários)
+do modelo da plataforma.
+
+Alguns modelos complexos, também.
+
