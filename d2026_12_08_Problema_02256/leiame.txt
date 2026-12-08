@@ -1,0 +1,21 @@
+Direto no LeetCode e pelo tablet.
+
+Era o mesmo problema do dia 04/12/2022, que eu havia feito, com muito custo, um
+modelo em Python 3. Só fiz repostar.
+
+Em Python 3.
+
+98ms. Muito excelente.
+
+Memória, excelente.
+
+Na vez anterior o tempo tinha sido 2572ms, mediano. E memória também tinha sido
+mediana.
+
+Ainda pensei em fazer um modelo melhor, mesmo antes de postar ou de registrar.
+Mas, vendo, até, as postagens dos demais, vi que seria isso mesmo. Todos eram
+complexos e não vi como encurtar mais. O que vi foi fazer alguns pequenos
+ajustes, para ficar mais "bunitinho", e todos deveriam utilizar prefixação,
+o que meu modelo já fazia.
+
+Na vez anterior, a plataforma me mostrava algumas soluções. Desta vez, não.
