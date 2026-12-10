@@ -1,0 +1,28 @@
+Direto no LeetCode.
+
+A plataforma me apresentava duas soluções, que eu nem olhei.
+
+Estava no tablet e vi, de cara, uma ideia, utilizando mapa. As dicas da
+plataforma sugeriam isso. Porém, estou com preguiça de implementar no tablet,
+ultimamente. Então, quando estava no notebook, fiz o desafio.
+
+Após postar, vi que minha ideia era bem similar à primeira da plataforma. Mas
+considero a minha mais "bunitinha", pois reduzia algumas linhas de código ao
+aplicar funcionalidades natas de JavaScript. A da plataforma tinha dois laços,
+independentes, explícitos, e eu utilizava uma iteração, para o primeiro.
+
+Porém, o segundo laço tinha atribuições diretas no próprio cabeçalho: (for const
+ [x, y] of), que eu preciso fixar para utilizar.
+
+A segunda era bem interessante, para estudos. Fazia a atividade de forma reversa
+e o segundo laço somente buscava os valores finais. Bem interessante.
+
+Em JavaScript, para praticar.
+
+54ms. Mediano.
+
+Memória, ruim.
+
+Vi códigos idênticos ao da plataforma. Porém, modificando, somente, nomes de
+variáveis. Alguns ainda modificavam um pouco mais. Porém, a maioria era assim:
+uma leve modificação no modelo da plataforma.
