@@ -1,0 +1,19 @@
+Direto no LeetCode e pelo tablet.
+
+A plataforma me apresentava uma solução, que eu nem olhei.
+
+Após postar, vi que minha ideia era similar à da plataforma, modificando a forma
+de implementação. Alguns códigos dos demais também era parecidos com a ideia da
+plataform, porém, havia muitos códigos infantis e complexos.
+
+Não vi como fazer por linha única. Mas, fiz em Python 3, para aproveitar
+simplificades da linguagem.
+
+0ms. Melhor, impossível.
+
+Memória, medianamente ruim.
+
+Vi alguns códigos infantis e complexos.
+
+A forma de implementação da plataforma tinha aproveitava uma situação de forma
+bem interessante.
