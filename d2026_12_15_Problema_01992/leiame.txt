@@ -1,0 +1,25 @@
+Direto no LeetCode e pelo tablet.
+
+Era o mesmo problema do dia 20/04/2024, que eu havia feito um modelo em C++. Só
+fiz repostar.
+
+Em C++.
+
+18ms. Muito bom.
+
+Memória, excelente.
+
+Na vez anterior, o tempo foi 102ms, sendo medianamente boa. A memória era muito
+excelente. Em termos absolutos, aumentou bem pouquinho o consumo de memória.
+
+Quando fui postar, distraído, não observer que a linguagem selecionada no editor
+da plataforma era Python 3 e não havia código. Apesar de ter visto o código
+anterior, não sei o motivo de não ter apertado a opção de copiar para o editor.
+
+Então, apertei o botão de teste e, no reflexo, sem perceber que já tinha
+indicado erro, a plataforma retornou um erro em tempo de execução por não haver
+um bloco de código.
+
+O código era muito extenso. Nem inventei de ver se poderia fazer melhor. Aliás,
+se não tivesse sido postado anteriormente, acho, pelo momento, nem teria pensado
+em fazer.
