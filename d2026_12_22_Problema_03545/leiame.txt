@@ -1,0 +1,27 @@
+Direto no LeetCode e pelo tablet.
+
+A plataforma me apresentava uma solução, que eu nem olhei.
+
+Após postar, vendo as postagens dos demais participantes, que era uma ideia mais
+matemática, resolvi fazer uma segunda postagem, conforme minhas ideias.
+
+Modelo 1 (Python 3): 2ms. Medianamente bom. Memória, medianamente boa. Era um
+código bem complexo, mas foi como entendi o problema. Tinha um laço dentro de
+outro, uma busca por um valor mínimo para ser encontrado no laço interno, uma
+modificação de lista dentro de um laço onde era usado no cabeçalho e, até,
+break. Mas foi o que interpretei.
+
+Modelo 2 (Python 3): 4ms. Ruim. Memória, mediana. Achava que seria melhor que o
+anterior. Utilizava uma ideia mais matemática, na forma como eu faria se tivesse
+já iniciado raciocinando assim.
+
+Apesar de tudo, meu raciocínio não digeriu bem a segunda ideia. Eu não o teria
+feito ou imaginado essa forma de fazer se não fosse vendo as postagens dos
+demais. Porém, fiz do zero e era uma formulação simples e com uma boa lógica
+envolvendo a matemática.
+
+Essa segunda ideia era a forma do modelo da plataforma. Mas com minha forma de
+imaginar. Exemplo: a ordem utilizava pela plataforma era inversa e a contagem
+era utilizando a parte inicial. A minha ficava, até, um pouco mais complicada de
+imaginar. Mas, pelo menos, ficou diferente da plataforma, apesar de manter a
+mesma base de raciocínio.
