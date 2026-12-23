@@ -1,0 +1,28 @@
+Direto no LeetCode e pelo tablet.
+
+A plataforma me apresentava uma solução, que eu nem olhei.
+
+Inicialmente, tive uma ideia, que passou de primeira.
+
+Após postar, vendo as postagens dos demais participantes, considerei fazer um
+segundo modelo, com menos linhas de código (não vi como deixar única).
+
+Esse novo modelo era como eu implementaria se tivesse raciocinado se tivesse
+pensado mais diretamente.
+
+O modelo apresentado pela plataforma era um pouquinho complexo, com um código
+mais extenso que meu primeiro modelo. Porém, tinha uma boa sugestão de um código
+bem enxuto, se fosse bem implementado.
+
+Modelo 1 (Python 3): 1ms. Medianamente ruim. Memória, medianamente ruim.
+Utilizava um laço para formar e um segundo laço (embutido em uma compreensão de
+lista) para testar a resposta.
+
+Modelo 2 (Python 3): 1ms. Medianamente ruim. Memória, medianamente ruim. Era um
+pouco mais simples que o anterior. Fazia uma acumulação direta em uma string e a
+cada etapa um teste simples para ver se esgotou acumular. No final, fazia um
+teste simples e direto para obter a resposta.
+
+Nas postagens dos demais, alguns códigos bem intessantes. Outros, bem infantis.
+Mas nenhum que vi era de linha única, pois havia necessidade de um certo preparo
+antes de fazer o teste final.
